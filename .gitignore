@@ -1,3 +1,4 @@
 .env
 __pycache__/
 sample_open_ai_wrapper.py
+auth.db
